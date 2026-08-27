@@ -331,6 +331,10 @@ Create a `.env.local` file in the frontend directory:
 VITE_API_URL=http://localhost:5000/api
 ```
 
+For Vercel, add `VITE_API_URL` in the project settings and set it to the
+public URL of the deployed backend, including `/api` (for example,
+`https://your-backend.example.com/api`). Redeploy after changing it.
+
 ## Future Enhancements
 
 - [ ] Implement remaining list/form pages
